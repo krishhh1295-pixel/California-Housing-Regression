@@ -70,5 +70,4 @@ This project demonstrates the implementation of five supervised machine learning
 
 The models were trained, tested and compared using different evaluation metrics to understand their performance and identify the most suitable regression algorithm.
 
-## 11. Author
-Machine Learning Regression Assignment
+
